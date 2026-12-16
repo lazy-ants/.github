@@ -20,6 +20,7 @@ We also publish small open-source projects: terminal games and developer tools. 
 | [**agent-orchestra**](https://github.com/lazy-ants/agent-orchestra) | Composable orchestration patterns for LLM agents: sequence, parallel fan-out, router, evaluator-optimizer loop and a supervisor with guardrails and budgets. Runs offline on a mock model. | TypeScript |
 | [**agent-ready-store**](https://github.com/lazy-ants/agent-ready-store) | Audits whether an online store, Shopify or any other, is ready for AI shopping agents: crawler policy, structured product data, catalog and speed, scored 0 to 100. | Go, no dependencies |
 | [**webhook-guard**](https://github.com/lazy-ants/webhook-guard) | Receive Shopify and Stripe-style webhooks safely: raw-body signature checks, replay protection and idempotent processing. | TypeScript, no dependencies |
+| [**mcp-guard**](https://github.com/lazy-ants/mcp-guard) | Offline scanner for MCP client configs: unpinned packages, inline secrets, insecure transport, broad mounts. Pins tool definitions to catch changes after approval and lints them for hidden instructions. Never runs a server. | TypeScript, no dependencies |
 
 ## Design
 
