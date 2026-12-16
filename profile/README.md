@@ -27,6 +27,13 @@ We also publish small open-source projects: terminal games and developer tools. 
 |---|---|---|
 | [**figma-lint**](https://github.com/lazy-ants/figma-lint) | Design-quality linter for Figma files: default layer names, missing auto layout, off-grid spacing, unstyled text and WCAG contrast. Runs as a CLI or as a read-only MCP server. | TypeScript, no dependencies |
 
+## PHP
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**symfony-idempotency**](https://github.com/lazy-ants/symfony-idempotency) | Makes POST and PATCH requests safely retryable with the `Idempotency-Key` header: stored replays, conflict detection, per-user scoping. | Symfony bundle |
+| [**laravel-agent-ready**](https://github.com/lazy-ants/laravel-agent-ready) | Makes a Laravel store readable for AI shopping agents: `llms.txt`, a robots.txt policy for AI crawlers and validated schema.org product markup. | Laravel package |
+
 ## Terminal games
 
 | Project | What it is | Stack |
