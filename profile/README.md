@@ -1,0 +1,64 @@
+# Lazy Ants
+
+**We are Lazy Ants.** We design, build and launch AI, eCommerce and Web3 products.
+
+We work where engineering decisions are hard to reverse and directly affect revenue, scale or trust: live systems, growing platforms, real users. For us a launch is the proof. It has to ship, work for real users and keep delivering after release.
+
+🌐 [lazy-ants.de](https://lazy-ants.de) · [lazy-ants.com](https://lazy-ants.com) · ✉️ [hello@lazy-ants.de](mailto:hello@lazy-ants.de)
+
+| 🇩🇪 Germany | 🇺🇸 United States | 🇪🇸 Spain |
+|---|---|---|
+| Frankfurt am Main | Las Vegas, Nevada | Valencia |
+| [+49 691 750 6901](tel:+496917506901) | [+1 702 485 0191](tel:+17024850191) | [+34 603 543 337](tel:+34603543337) |
+
+We also publish small open-source projects: terminal games and developer tools. Everything except the older projects at the bottom is MIT-licensed.
+
+## AI and eCommerce
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**agent-orchestra**](https://github.com/lazy-ants/agent-orchestra) | Composable orchestration patterns for LLM agents: sequence, parallel fan-out, router, evaluator-optimizer loop and a supervisor with guardrails and budgets. Runs offline on a mock model. | TypeScript |
+| [**agent-ready-store**](https://github.com/lazy-ants/agent-ready-store) | Audits whether an online store, Shopify or any other, is ready for AI shopping agents: crawler policy, structured product data, catalog and speed, scored 0 to 100. | Go, no dependencies |
+| [**webhook-guard**](https://github.com/lazy-ants/webhook-guard) | Receive Shopify and Stripe-style webhooks safely: raw-body signature checks, replay protection and idempotent processing. | TypeScript, no dependencies |
+
+## Terminal games
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**tiny-rogue**](https://github.com/lazy-ants/tiny-rogue) | A complete roguelike: 8 procedurally generated floors, shadowcast field of view, 9 monster types, hunger, traps and a dragon. `--daily` seed and high scores. | Python, no dependencies |
+| [**picross-cli**](https://github.com/lazy-ants/picross-cli) | Nonograms with 14 hand-made puzzles whose solutions are proven unique, hints, undo/redo and a built-in solver. | Go, no dependencies |
+| [**mirror-maze**](https://github.com/lazy-ants/mirror-maze) | A laser puzzle: place mirrors until every target lights up. 15 levels, beam splitters, solver-powered hints. | TypeScript, no runtime deps |
+
+## Developer tools
+
+| Project | What it does | Stack |
+|---|---|---|
+| [remote-manager](https://github.com/lazy-ants/remote-manager) | Mass management and monitoring of remote servers | Go |
+| [uptime-pulse](https://github.com/lazy-ants/uptime-pulse) | Check URLs for status and latency | TypeScript, Docker |
+| [hostwatch](https://github.com/lazy-ants/hostwatch) | Concurrent TCP reachability checks | Go, bash, Docker |
+| [logslice](https://github.com/lazy-ants/logslice) | Filter logs by level, time window and text | Rust |
+| [slim-shortener](https://github.com/lazy-ants/slim-shortener) | URL shortener API | PHP, Slim 4, Docker |
+| [solana-sentinel](https://github.com/lazy-ants/solana-sentinel) | Watch Solana wallets over JSON-RPC | Python |
+| [streak-kit](https://github.com/lazy-ants/streak-kit) | One habit-streak algorithm for iOS, Flutter and Android | Swift, Dart, Kotlin |
+
+## Smart contracts (not audited)
+
+| Project | What it does |
+|---|---|
+| [merkle-airdrop](https://github.com/lazy-ants/merkle-airdrop) | Merkle-proof token airdrop with a packed claim bitmap |
+| [token-streams](https://github.com/lazy-ants/token-streams) | Linear token streams for vesting and payroll, with invariant and fuzz tests |
+| [stablecoin-checkout](https://github.com/lazy-ants/stablecoin-checkout) | Stablecoin merchant checkout: fixed-price orders, escrow with a refund window, atomic fee split, and spending mandates that let an AI agent pay within set limits |
+
+All three are written in Solidity and tested with Foundry. Do not put real funds behind them without an independent review.
+
+## Older projects
+
+[filecessor](https://github.com/lazy-ants/filecessor), an image upload and processing service, plus its
+[transformation](https://github.com/lazy-ants/filecessor-transformation) image and a few other repositories from 2016–2017.
+Most of them are no longer maintained.
+
+---
+
+**Have a project in mind?** Tell us what you need: [hello@lazy-ants.de](mailto:hello@lazy-ants.de).
+
+Spotted a bug in one of our open-source projects? Open an issue in its repository.
