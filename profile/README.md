@@ -18,15 +18,15 @@ We also publish small open-source projects: terminal games and developer tools. 
 | Project | What it does | Stack |
 |---|---|---|
 | [**agent‑orchestra**](https://github.com/lazy-ants/agent-orchestra) | Composable orchestration patterns for LLM agents: sequence, parallel fan-out, router, evaluator-optimizer loop and a supervisor with guardrails and budgets. Runs offline on a mock model. | TypeScript |
-| [**agent‑ready‑store**](https://github.com/lazy-ants/agent-ready-store) | Audits whether an online store, Shopify or any other, is ready for AI shopping agents: crawler policy, structured product data, catalog and speed, scored 0 to 100. | Go, no dependencies |
-| [**webhook‑guard**](https://github.com/lazy-ants/webhook-guard) | Receive Shopify and Stripe-style webhooks safely: raw-body signature checks, replay protection and idempotent processing. | TypeScript, no dependencies |
-| [**mcp‑guard**](https://github.com/lazy-ants/mcp-guard) | Offline scanner for MCP client configs: unpinned packages, inline secrets, insecure transport, broad mounts. Pins tool definitions to catch changes after approval and lints them for hidden instructions. Never runs a server. | TypeScript, no dependencies |
+| [**agent‑ready‑store**](https://github.com/lazy-ants/agent-ready-store) | Audits whether an online store, Shopify or any other, is ready for AI shopping agents: crawler policy, structured product data, catalog and speed, scored 0 to 100. | Go, no deps |
+| [**webhook‑guard**](https://github.com/lazy-ants/webhook-guard) | Receive Shopify and Stripe-style webhooks safely: raw-body signature checks, replay protection and idempotent processing. | TypeScript, no deps |
+| [**mcp‑guard**](https://github.com/lazy-ants/mcp-guard) | Offline scanner for MCP client configs: unpinned packages, inline secrets, insecure transport, broad mounts. Pins tool definitions to catch changes after approval and lints them for hidden instructions. Never runs a server. | TypeScript, no deps |
 
 ## Design
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**figma‑lint**](https://github.com/lazy-ants/figma-lint) | Design-quality linter for Figma files: default layer names, missing auto layout, off-grid spacing, unstyled text and WCAG contrast. Runs as a CLI or as a read-only MCP server. | TypeScript, no dependencies |
+| [**figma‑lint**](https://github.com/lazy-ants/figma-lint) | Design-quality linter for Figma files: default layer names, missing auto layout, off-grid spacing, unstyled text and WCAG contrast. Runs as a CLI or as a read-only MCP server. | TypeScript, no deps |
 
 ## PHP
 
@@ -39,14 +39,14 @@ We also publish small open-source projects: terminal games and developer tools. 
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**einvoice‑check**](https://github.com/lazy-ants/einvoice-check) | Fast pre-flight check for XRechnung and EN 16931 e-invoices (UBL and CII) without a JVM. Covers a documented subset of the official rules and does not replace the KoSIT validator. | Go, no dependencies |
+| [**einvoice‑check**](https://github.com/lazy-ants/einvoice-check) | Fast pre-flight check for XRechnung and EN 16931 e-invoices (UBL and CII) without a JVM. Covers a documented subset of the official rules and does not replace the KoSIT validator. | Go, no deps |
 
 ## Terminal games
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**tiny‑rogue**](https://github.com/lazy-ants/tiny-rogue) | A complete roguelike: 8 procedurally generated floors, shadowcast field of view, 9 monster types, hunger, traps and a dragon. `--daily` seed and high scores. | Python, no dependencies |
-| [**picross‑cli**](https://github.com/lazy-ants/picross-cli) | Nonograms with 14 hand-made puzzles whose solutions are proven unique, hints, undo/redo and a built-in solver. | Go, no dependencies |
+| [**tiny‑rogue**](https://github.com/lazy-ants/tiny-rogue) | A complete roguelike: 8 procedurally generated floors, shadowcast field of view, 9 monster types, hunger, traps and a dragon. `--daily` seed and high scores. | Python, no deps |
+| [**picross‑cli**](https://github.com/lazy-ants/picross-cli) | Nonograms with 14 hand-made puzzles whose solutions are proven unique, hints, undo/redo and a built-in solver. | Go, no deps |
 | [**mirror‑maze**](https://github.com/lazy-ants/mirror-maze) | A laser puzzle: place mirrors until every target lights up. 15 levels, beam splitters, solver-powered hints. | TypeScript, no runtime deps |
 
 ## Developer tools
