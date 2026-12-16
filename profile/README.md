@@ -17,57 +17,57 @@ We also publish small open-source projects: terminal games and developer tools. 
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**agent-orchestra**](https://github.com/lazy-ants/agent-orchestra) | Composable orchestration patterns for LLM agents: sequence, parallel fan-out, router, evaluator-optimizer loop and a supervisor with guardrails and budgets. Runs offline on a mock model. | TypeScript |
-| [**agent-ready-store**](https://github.com/lazy-ants/agent-ready-store) | Audits whether an online store, Shopify or any other, is ready for AI shopping agents: crawler policy, structured product data, catalog and speed, scored 0 to 100. | Go, no dependencies |
-| [**webhook-guard**](https://github.com/lazy-ants/webhook-guard) | Receive Shopify and Stripe-style webhooks safely: raw-body signature checks, replay protection and idempotent processing. | TypeScript, no dependencies |
-| [**mcp-guard**](https://github.com/lazy-ants/mcp-guard) | Offline scanner for MCP client configs: unpinned packages, inline secrets, insecure transport, broad mounts. Pins tool definitions to catch changes after approval and lints them for hidden instructions. Never runs a server. | TypeScript, no dependencies |
+| [**agent‑orchestra**](https://github.com/lazy-ants/agent-orchestra) | Composable orchestration patterns for LLM agents: sequence, parallel fan-out, router, evaluator-optimizer loop and a supervisor with guardrails and budgets. Runs offline on a mock model. | TypeScript |
+| [**agent‑ready‑store**](https://github.com/lazy-ants/agent-ready-store) | Audits whether an online store, Shopify or any other, is ready for AI shopping agents: crawler policy, structured product data, catalog and speed, scored 0 to 100. | Go, no dependencies |
+| [**webhook‑guard**](https://github.com/lazy-ants/webhook-guard) | Receive Shopify and Stripe-style webhooks safely: raw-body signature checks, replay protection and idempotent processing. | TypeScript, no dependencies |
+| [**mcp‑guard**](https://github.com/lazy-ants/mcp-guard) | Offline scanner for MCP client configs: unpinned packages, inline secrets, insecure transport, broad mounts. Pins tool definitions to catch changes after approval and lints them for hidden instructions. Never runs a server. | TypeScript, no dependencies |
 
 ## Design
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**figma-lint**](https://github.com/lazy-ants/figma-lint) | Design-quality linter for Figma files: default layer names, missing auto layout, off-grid spacing, unstyled text and WCAG contrast. Runs as a CLI or as a read-only MCP server. | TypeScript, no dependencies |
+| [**figma‑lint**](https://github.com/lazy-ants/figma-lint) | Design-quality linter for Figma files: default layer names, missing auto layout, off-grid spacing, unstyled text and WCAG contrast. Runs as a CLI or as a read-only MCP server. | TypeScript, no dependencies |
 
 ## PHP
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**symfony-idempotency**](https://github.com/lazy-ants/symfony-idempotency) | Makes POST and PATCH requests safely retryable with the `Idempotency-Key` header: stored replays, conflict detection, per-user scoping. | Symfony bundle |
-| [**laravel-agent-ready**](https://github.com/lazy-ants/laravel-agent-ready) | Makes a Laravel store readable for AI shopping agents: `llms.txt`, a robots.txt policy for AI crawlers and validated schema.org product markup. | Laravel package |
+| [**symfony‑idempotency**](https://github.com/lazy-ants/symfony-idempotency) | Makes POST and PATCH requests safely retryable with the `Idempotency-Key` header: stored replays, conflict detection, per-user scoping. | Symfony bundle |
+| [**laravel‑agent‑ready**](https://github.com/lazy-ants/laravel-agent-ready) | Makes a Laravel store readable for AI shopping agents: `llms.txt`, a robots.txt policy for AI crawlers and validated schema.org product markup. | Laravel package |
 
 ## Compliance
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**einvoice-check**](https://github.com/lazy-ants/einvoice-check) | Fast pre-flight check for XRechnung and EN 16931 e-invoices (UBL and CII) without a JVM. Covers a documented subset of the official rules and does not replace the KoSIT validator. | Go, no dependencies |
+| [**einvoice‑check**](https://github.com/lazy-ants/einvoice-check) | Fast pre-flight check for XRechnung and EN 16931 e-invoices (UBL and CII) without a JVM. Covers a documented subset of the official rules and does not replace the KoSIT validator. | Go, no dependencies |
 
 ## Terminal games
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**tiny-rogue**](https://github.com/lazy-ants/tiny-rogue) | A complete roguelike: 8 procedurally generated floors, shadowcast field of view, 9 monster types, hunger, traps and a dragon. `--daily` seed and high scores. | Python, no dependencies |
-| [**picross-cli**](https://github.com/lazy-ants/picross-cli) | Nonograms with 14 hand-made puzzles whose solutions are proven unique, hints, undo/redo and a built-in solver. | Go, no dependencies |
-| [**mirror-maze**](https://github.com/lazy-ants/mirror-maze) | A laser puzzle: place mirrors until every target lights up. 15 levels, beam splitters, solver-powered hints. | TypeScript, no runtime deps |
+| [**tiny‑rogue**](https://github.com/lazy-ants/tiny-rogue) | A complete roguelike: 8 procedurally generated floors, shadowcast field of view, 9 monster types, hunger, traps and a dragon. `--daily` seed and high scores. | Python, no dependencies |
+| [**picross‑cli**](https://github.com/lazy-ants/picross-cli) | Nonograms with 14 hand-made puzzles whose solutions are proven unique, hints, undo/redo and a built-in solver. | Go, no dependencies |
+| [**mirror‑maze**](https://github.com/lazy-ants/mirror-maze) | A laser puzzle: place mirrors until every target lights up. 15 levels, beam splitters, solver-powered hints. | TypeScript, no runtime deps |
 
 ## Developer tools
 
 | Project | What it does | Stack |
 |---|---|---|
-| [remote-manager](https://github.com/lazy-ants/remote-manager) | Mass management and monitoring of remote servers | Go |
-| [uptime-pulse](https://github.com/lazy-ants/uptime-pulse) | Check URLs for status and latency | TypeScript, Docker |
+| [remote‑manager](https://github.com/lazy-ants/remote-manager) | Mass management and monitoring of remote servers | Go |
+| [uptime‑pulse](https://github.com/lazy-ants/uptime-pulse) | Check URLs for status and latency | TypeScript, Docker |
 | [hostwatch](https://github.com/lazy-ants/hostwatch) | Concurrent TCP reachability checks | Go, bash, Docker |
 | [logslice](https://github.com/lazy-ants/logslice) | Filter logs by level, time window and text | Rust |
-| [slim-shortener](https://github.com/lazy-ants/slim-shortener) | URL shortener API | PHP, Slim 4, Docker |
-| [solana-sentinel](https://github.com/lazy-ants/solana-sentinel) | Watch Solana wallets over JSON-RPC | Python |
-| [streak-kit](https://github.com/lazy-ants/streak-kit) | One habit-streak algorithm for iOS, Flutter and Android | Swift, Dart, Kotlin |
+| [slim‑shortener](https://github.com/lazy-ants/slim-shortener) | URL shortener API | PHP, Slim 4, Docker |
+| [solana‑sentinel](https://github.com/lazy-ants/solana-sentinel) | Watch Solana wallets over JSON-RPC | Python |
+| [streak‑kit](https://github.com/lazy-ants/streak-kit) | One habit-streak algorithm for iOS, Flutter and Android | Swift, Dart, Kotlin |
 
 ## Smart contracts (not audited)
 
 | Project | What it does |
 |---|---|
-| [merkle-airdrop](https://github.com/lazy-ants/merkle-airdrop) | Merkle-proof token airdrop with a packed claim bitmap |
-| [token-streams](https://github.com/lazy-ants/token-streams) | Linear token streams for vesting and payroll, with invariant and fuzz tests |
-| [stablecoin-checkout](https://github.com/lazy-ants/stablecoin-checkout) | Stablecoin merchant checkout: fixed-price orders, escrow with a refund window, atomic fee split, and spending mandates that let an AI agent pay within set limits |
+| [merkle‑airdrop](https://github.com/lazy-ants/merkle-airdrop) | Merkle-proof token airdrop with a packed claim bitmap |
+| [token‑streams](https://github.com/lazy-ants/token-streams) | Linear token streams for vesting and payroll, with invariant and fuzz tests |
+| [stablecoin‑checkout](https://github.com/lazy-ants/stablecoin-checkout) | Stablecoin merchant checkout: fixed-price orders, escrow with a refund window, atomic fee split, and spending mandates that let an AI agent pay within set limits |
 
 All three are written in Solidity and tested with Foundry. Do not put real funds behind them without an independent review.
 
