@@ -34,6 +34,12 @@ We also publish small open-source projects: terminal games and developer tools. 
 | [**symfony-idempotency**](https://github.com/lazy-ants/symfony-idempotency) | Makes POST and PATCH requests safely retryable with the `Idempotency-Key` header: stored replays, conflict detection, per-user scoping. | Symfony bundle |
 | [**laravel-agent-ready**](https://github.com/lazy-ants/laravel-agent-ready) | Makes a Laravel store readable for AI shopping agents: `llms.txt`, a robots.txt policy for AI crawlers and validated schema.org product markup. | Laravel package |
 
+## Compliance
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**einvoice-check**](https://github.com/lazy-ants/einvoice-check) | Fast pre-flight check for XRechnung and EN 16931 e-invoices (UBL and CII) without a JVM. Covers a documented subset of the official rules and does not replace the KoSIT validator. | Go, no dependencies |
+
 ## Terminal games
 
 | Project | What it is | Stack |
