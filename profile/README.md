@@ -21,6 +21,12 @@ We also publish small open-source projects: terminal games and developer tools. 
 | [**agent-ready-store**](https://github.com/lazy-ants/agent-ready-store) | Audits whether an online store, Shopify or any other, is ready for AI shopping agents: crawler policy, structured product data, catalog and speed, scored 0 to 100. | Go, no dependencies |
 | [**webhook-guard**](https://github.com/lazy-ants/webhook-guard) | Receive Shopify and Stripe-style webhooks safely: raw-body signature checks, replay protection and idempotent processing. | TypeScript, no dependencies |
 
+## Design
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**figma-lint**](https://github.com/lazy-ants/figma-lint) | Design-quality linter for Figma files: default layer names, missing auto layout, off-grid spacing, unstyled text and WCAG contrast. Runs as a CLI or as a read-only MCP server. | TypeScript, no dependencies |
+
 ## Terminal games
 
 | Project | What it is | Stack |
