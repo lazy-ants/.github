@@ -11,7 +11,7 @@ We work where engineering decisions are hard to reverse and directly affect reve
 | Frankfurt am Main | Las Vegas, Nevada | Valencia |
 | [+49 691 750 6901](tel:+496917506901) | [+1 702 485 0191](tel:+17024850191) | [+34 603 543 337](tel:+34603543337) |
 
-We also publish small open-source projects: terminal games and developer tools. Everything except the older projects at the bottom is MIT-licensed.
+We also publish small open-source projects: games and developer tools. Everything except the older projects at the bottom is MIT-licensed.
 
 ## AI and eCommerce
 
@@ -48,6 +48,12 @@ We also publish small open-source projects: terminal games and developer tools. 
 | [**tiny‑rogue**](https://github.com/lazy-ants/tiny-rogue) | A complete roguelike: 8 procedurally generated floors, shadowcast field of view, 9 monster types, hunger, traps and a dragon. `--daily` seed and high scores. | Python, no deps |
 | [**picross‑cli**](https://github.com/lazy-ants/picross-cli) | Nonograms with 14 hand-made puzzles whose solutions are proven unique, hints, undo/redo and a built-in solver. | Go, no deps |
 | [**mirror‑maze**](https://github.com/lazy-ants/mirror-maze) | A laser puzzle: place mirrors until every target lights up. 15 levels, beam splitters, solver-powered hints. | TypeScript, no runtime deps |
+
+## Browser games
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**midnight‑sleigh**](https://github.com/lazy-ants/midnight-sleigh) | A New Year's Eve game: fly Santa's sleigh over a village, drop presents down the chimneys and dodge Grinches on rocket packs before midnight. [Play it in the browser](https://lazy-ants.github.io/midnight-sleigh/). | Go compiled to WebAssembly, no deps |
 
 ## Developer tools
 
