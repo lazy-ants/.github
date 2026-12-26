@@ -54,6 +54,7 @@ We also publish small open-source projects: games and developer tools. Everythin
 | Project | What it is | Stack |
 |---|---|---|
 | [**midnight‑sleigh**](https://github.com/lazy-ants/midnight-sleigh) | A New Year's Eve game: fly Santa's sleigh over a village, drop presents down the chimneys and dodge Grinches on rocket packs before midnight. [Play it in the browser](https://lazy-ants.github.io/midnight-sleigh/). | Go compiled to WebAssembly, no deps |
+| [**404‑game**](https://github.com/lazy-ants/404-game) | Tarakozyabras, an endless runner: pick one of three creatures, jump and duck through ever faster rounds, collect coins and climb a local top-10. [Play it in the browser](https://lazy-ants.github.io/404-game/). | Vanilla JS and Canvas, no deps |
 
 ## Developer tools
 
