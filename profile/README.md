@@ -46,7 +46,7 @@ We also publish small open-source projects: games and developer tools. Everythin
 | Project | What it is | Stack |
 |---|---|---|
 | [**tiny‑rogue**](https://github.com/lazy-ants/tiny-rogue) | A complete roguelike: 8 procedurally generated floors, shadowcast field of view, 9 monster types, hunger, traps and a dragon. `--daily` seed and high scores. | Python, no deps |
-| [**picross‑cli**](https://github.com/lazy-ants/picross-cli) | Nonograms with 14 hand-made puzzles whose solutions are proven unique, hints, undo/redo and a built-in solver. | Go, no deps |
+| [**picross‑cli**](https://github.com/lazy-ants/picross-cli) | Nonograms with 14 hand-made puzzles whose solutions are proven unique, hints, undo/redo and a built-in solver. Load your own puzzle from a file. | Go, no deps |
 | [**mirror‑maze**](https://github.com/lazy-ants/mirror-maze) | A laser puzzle: place mirrors until every target lights up. 15 levels, beam splitters, solver-powered hints. | TypeScript, no runtime deps |
 
 ## Browser games
